@@ -193,6 +193,28 @@ def weather_html(sid, sh, s0, s1, add):
     return out
 
 
+def overlay(sh, sid, s0, s1, add, js):
+    """custom drawn props for a shot (camels, doors, ...): raw HTML/SVG plus GSAP lines.
+    Tokens: {sid} = this shot's id; @S/@X = shot start/end; @L<n>/@E<n> = start/end of line n.
+    "world": true places it in world space (moves with the camera, coordinates = frame px at zoom 1)."""
+    ov = sh["overlay"]
+
+    def _tok(m):
+        k = m.group(1)
+        if k == "S": return f"{s0:.3f}"
+        if k == "X": return f"{s1:.3f}"
+        i = int(k[1:])
+        return f'{sh["lines"][i]["start" if k[0] == "L" else "end"]:.3f}'
+
+    def tr(x):
+        return re.sub(r"@(S|X|[LE]\d+)", _tok, x.replace("{sid}", sid))
+    for line in ov.get("js", []):
+        add(tr(line))
+    for name, when in ov.get("sfx", []):
+        js.append(f'audio_{name}({eval(tr(when), {"__builtins__": {}}):.3f});')
+    return tr(ov["html"])
+
+
 def build_html(ep, shots, total):
     js, html = [], []
     add = js.append
@@ -399,6 +421,8 @@ def build_html(ep, shots, total):
             add(f'tl.fromTo("#{sid}-v{vi}", {{opacity: 0, scale: 2.2, rotation: {-14 if ok else 14}}}, {{opacity: 1, scale: 1, rotation: {-4 if ok else 4}, duration: 0.28, ease: "back.out(2.4)"}}, {at:.3f});')
             js.append(f'audio_{"pop" if ok else "stamp"}({at+0.05:.3f});')
 
+        if sh.get("overlay", {}).get("world"):
+            st_html += f'<div style="position:absolute;inset:0">{overlay(sh, sid, s0, s1, add, js)}</div>'
         bg = f'<img class="bg" src="sets/{sh["set"]}.png" alt="">'
         html.append(f'<div id="{sid}" class="shot"><div id="{sid}-k" class="shake"><div id="{sid}-w" class="world">{bg}{"".join(sign_html)}{"".join(ch_html)}</div>{weather_html(sid, sh, s0, s1, add)}'
                     f'<div id="{sid}-w2" class="world" style="z-index:45">{"".join(lu_html)}{st_html}</div></div></div>')
@@ -408,24 +432,10 @@ def build_html(ep, shots, total):
             add(f'tl.set("#{sid}-stamp", {{opacity: 0}}, {s1});')
 
         # ---- frame overlays: title, timer, cta, answer
-        if sh.get("overlay"):
-            # custom drawn props for a shot (camels, doors, ...): raw HTML/SVG plus GSAP lines.
-            # Tokens: {sid} = this shot's id; @S/@X = shot start/end; @L<n>/@E<n> = start/end of line n.
-            ov = sh["overlay"]
-            def _tok(m):
-                k = m.group(1)
-                if k == "S": return f"{s0:.3f}"
-                if k == "X": return f"{s1:.3f}"
-                i = int(k[1:])
-                return f'{sh["lines"][i]["start" if k[0] == "L" else "end"]:.3f}'
-            def tr(x):
-                return re.sub(r"@(S|X|[LE]\d+)", _tok, x.replace("{sid}", sid))
-            html.append(f'<div id="{sid}-ov" class="ov">{tr(ov["html"])}</div>')
+        if sh.get("overlay") and not sh["overlay"].get("world"):
+            ov_html = overlay(sh, sid, s0, s1, add, js)
+            html.append(f'<div id="{sid}-ov" class="ov">{ov_html}</div>')
             add(f'tl.set("#{sid}-ov", {{opacity: 1}}, {s0}); tl.set("#{sid}-ov", {{opacity: 0}}, {s1});')
-            for line in ov.get("js", []):
-                add(tr(line))
-            for name, when in ov.get("sfx", []):
-                js.append(f'audio_{name}({eval(tr(when), {"__builtins__": {}}):.3f});')
         if sh.get("hook"):
             # the scroll-stopper: big text that is on screen from the very first frame of the shot
             hk = sh["hook"]

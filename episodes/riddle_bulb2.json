@@ -1,0 +1,424 @@
+{
+  "number": 318,
+  "part": 1,
+  "slug": "riddle_bulb2",
+  "title": {
+    "ur": "TEHKHANE KE BULB",
+    "en": "THE BASEMENT BULBS"
+  },
+  "handle": "@AskFoxley",
+  "music": {
+    "bpm": 100,
+    "gain": 0.5
+  },
+  "answer_note": "Switch 1 on for 5 minutes, off; switch 2 on; go down: lit = switch 2 (A), warm = switch 1 (C), cold = switch 3 (B).",
+  "shots": [
+    {
+      "set": "ghar_switchboard",
+      "cast": [
+        {
+          "id": "raju",
+          "x": 0.34
+        },
+        {
+          "id": "kareem",
+          "x": 0.72,
+          "face": "left"
+        }
+      ],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.62
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.62
+          ],
+          "zoom": 1.0
+        }
+      },
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "caption_y": 1290,
+      "hold": 0.1,
+      "hook": {
+        "text": "EK HI MAUKA! NEECHE SIRF EK BAAR!",
+        "y": 160,
+        "dur": 99
+      },
+      "overlay": {
+        "html": "<div id=\"{sid}-on1\" style=\"position:absolute;left:73px;top:625px;width:38px;height:51px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q1\" style=\"position:absolute;left:92px;top:735px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div><div id=\"{sid}-on2\" style=\"position:absolute;left:126px;top:631px;width:35px;height:49px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q2\" style=\"position:absolute;left:143px;top:736px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div><div id=\"{sid}-on3\" style=\"position:absolute;left:175px;top:636px;width:34px;height:48px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q3\" style=\"position:absolute;left:192px;top:738px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div>",
+        "js": [],
+        "sfx": [],
+        "world": true
+      },
+      "lines": [
+        {
+          "who": "kareem",
+          "caption": "Yeh teen switch, neeche tehkhane ke teen bulb jalaate hain.",
+          "say": "ये तीन स्विच, नीचे तहख़ाने के तीन बल्ब जलाते हैं।",
+          "en": "These three switches light three bulbs down in the basement."
+        },
+        {
+          "who": "kareem",
+          "caption": "Batao kaunsa switch kaunsa bulb! Lekin neeche sirf ek baar ja sakte ho!",
+          "say": "बताओ कौनसा स्विच कौनसा बल्ब! लेकिन नीचे सिर्फ़ एक बार जा सकते हो!",
+          "en": "Tell me which switch is which bulb! But you can only go down once!",
+          "after": "signature_scheming"
+        }
+      ]
+    },
+    {
+      "set": "tehkhana_bulbs",
+      "transition": "whoosh",
+      "cast": [],
+      "dark": 0.25,
+      "caption_y": 1290,
+      "hold": 0.2,
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "zoom": 1.15
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "zoom": 1.25
+        }
+      },
+      "overlay": {
+        "html": "<div id=\"{sid}-glow0\" style=\"position:absolute;left:98px;top:237px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side, rgba(255,236,150,1), rgba(255,214,90,0.55) 35%, rgba(255,200,80,0) 100%);opacity:0;mix-blend-mode:normal\"></div><div id=\"{sid}-core0\" style=\"position:absolute;left:218px;top:351px;width:60px;height:72px;border-radius:50%;background:radial-gradient(closest-side, #FFFDE8, #FFE680 70%, rgba(255,230,128,0));opacity:0\"></div><div id=\"{sid}-n0\" style=\"position:absolute;left:248px;top:439px;transform:translateX(-50%);background:#2B2B2B;color:#fff;font-weight:900;font-size:36px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">A</div><div id=\"{sid}-glow1\" style=\"position:absolute;left:397px;top:237px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side, rgba(255,236,150,1), rgba(255,214,90,0.55) 35%, rgba(255,200,80,0) 100%);opacity:0;mix-blend-mode:normal\"></div><div id=\"{sid}-core1\" style=\"position:absolute;left:517px;top:351px;width:60px;height:72px;border-radius:50%;background:radial-gradient(closest-side, #FFFDE8, #FFE680 70%, rgba(255,230,128,0));opacity:0\"></div><div id=\"{sid}-n1\" style=\"position:absolute;left:547px;top:439px;transform:translateX(-50%);background:#2B2B2B;color:#fff;font-weight:900;font-size:36px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">B</div><div id=\"{sid}-glow2\" style=\"position:absolute;left:718px;top:237px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side, rgba(255,236,150,1), rgba(255,214,90,0.55) 35%, rgba(255,200,80,0) 100%);opacity:0;mix-blend-mode:normal\"></div><div id=\"{sid}-core2\" style=\"position:absolute;left:838px;top:351px;width:60px;height:72px;border-radius:50%;background:radial-gradient(closest-side, #FFFDE8, #FFE680 70%, rgba(255,230,128,0));opacity:0\"></div><div id=\"{sid}-n2\" style=\"position:absolute;left:868px;top:439px;transform:translateX(-50%);background:#2B2B2B;color:#fff;font-weight:900;font-size:36px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">C</div>",
+        "js": [],
+        "sfx": [],
+        "world": true
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Tehkhane mein teen bulb: A, B aur C. Upar se dikhte hi nahi!",
+          "say": "तहख़ाने में तीन बल्ब: ए, बी और सी। ऊपर से दिखते ही नहीं!",
+          "en": "Three bulbs in the basement: A, B and C. You can't see them from upstairs!"
+        }
+      ]
+    },
+    {
+      "set": "ghar_switchboard",
+      "transition": "whoosh",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.2,
+            0.36
+          ],
+          "zoom": 1.6
+        },
+        "to": {
+          "focus": [
+            0.2,
+            0.36
+          ],
+          "zoom": 1.7
+        }
+      },
+      "timer": 3,
+      "timer_y": 1500,
+      "caption_y": 1290,
+      "sfx": [
+        [
+          "riser",
+          0.0
+        ]
+      ],
+      "hold": 0.6,
+      "overlay": {
+        "html": "<div id=\"{sid}-on1\" style=\"position:absolute;left:73px;top:625px;width:38px;height:51px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q1\" style=\"position:absolute;left:92px;top:735px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div><div id=\"{sid}-on2\" style=\"position:absolute;left:126px;top:631px;width:35px;height:49px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q2\" style=\"position:absolute;left:143px;top:736px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div><div id=\"{sid}-on3\" style=\"position:absolute;left:175px;top:636px;width:34px;height:48px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q3\" style=\"position:absolute;left:192px;top:738px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div>",
+        "js": [],
+        "sfx": [],
+        "world": true
+      },
+      "cta": {
+        "after_timer": true,
+        "y": 160,
+        "main": "KAISE LABEL KAROGE? COMMENT KARO!",
+        "sub": "Jawab abhi aa raha hai..."
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Kaise pata karoge? Teen second!",
+          "say": "कैसे पता करोगे? तीन सेकंड!",
+          "en": "How do you find out? Three seconds!"
+        }
+      ]
+    },
+    {
+      "set": "ghar_switchboard",
+      "transition": "whoosh",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.45,
+            0.33
+          ],
+          "zoom": 1.12
+        },
+        "to": {
+          "focus": [
+            0.45,
+            0.33
+          ],
+          "zoom": 1.16
+        }
+      },
+      "caption_y": 1290,
+      "hold": 0.3,
+      "overlay": {
+        "html": "<div id=\"{sid}-on1\" style=\"position:absolute;left:73px;top:625px;width:38px;height:51px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-on2\" style=\"position:absolute;left:126px;top:631px;width:35px;height:49px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-on3\" style=\"position:absolute;left:175px;top:636px;width:34px;height:48px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><svg style=\"position:absolute;left:718px;top:384px;width:220px;height:220px;overflow:visible\" viewBox=\"-100 -100 200 200\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-45\" stroke=\"#2B2B2B\" stroke-width=\"9\" stroke-linecap=\"round\" transform=\"rotate(90)\"/><g id=\"{sid}-mh\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-72\" stroke=\"#C8342B\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><circle r=\"8\" fill=\"#2B2B2B\"/></svg><div id=\"{sid}-five\" style=\"position:absolute;left:738px;top:622px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;opacity:0;\">5 MINUTE BAAD...</div>",
+        "js": [
+          "tl.to(\"#{sid}-on1\", {opacity: 1, duration: 0.08}, @L0+0.4);",
+          "tl.fromTo(\"#{sid}-on1\", {scaleY: 1.3}, {scaleY: 1, duration: 0.2}, @L0+0.4);",
+          "tl.to(\"#{sid}-on1\", {opacity: 0, duration: 0.08}, @L0+2.9);",
+          "tl.fromTo(\"#{sid}-on1\", {scaleY: 1.3}, {scaleY: 1, duration: 0.2}, @L0+2.9);",
+          "tl.to(\"#{sid}-on2\", {opacity: 1, duration: 0.08}, @L1+0.4);",
+          "tl.fromTo(\"#{sid}-on2\", {scaleY: 1.3}, {scaleY: 1, duration: 0.2}, @L1+0.4);",
+          "tl.fromTo(\"#{sid}-mh\", {rotation: 0, svgOrigin: \"0 0\"}, {rotation: 360, svgOrigin: \"0 0\", duration: 1.4, ease: \"power1.inOut\"}, @L0+1.2);",
+          "tl.fromTo(\"#{sid}-five\", {opacity: 0, scale: 0.3}, {opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(3)\"}, @L0+1.2+0.2);"
+        ],
+        "sfx": [
+          [
+            "pop",
+            "@L0+0.4"
+          ],
+          [
+            "pop",
+            "@L0+2.9"
+          ],
+          [
+            "pop",
+            "@L1+0.4"
+          ],
+          [
+            "tick",
+            "@L0+1.2"
+          ],
+          [
+            "tick",
+            "@L0+1.2+0.5"
+          ],
+          [
+            "tick",
+            "@L0+1.2+1.0"
+          ]
+        ],
+        "world": true
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Switch ek on karo, paanch minute ruko, phir off kar do.",
+          "say": "स्विच एक ऑन करो, पाँच मिनट रुको, फिर ऑफ़ कर दो।",
+          "en": "Turn switch one on, wait five minutes, then turn it off.",
+          "sfx_before": "reveal"
+        },
+        {
+          "who": "foxley",
+          "caption": "Ab switch do on karo, aur seedha neeche jao!",
+          "say": "अब स्विच दो ऑन करो, और सीधा नीचे जाओ!",
+          "en": "Now turn switch two on, and go straight down!"
+        }
+      ]
+    },
+    {
+      "set": "tehkhana_bulbs",
+      "transition": "whoosh",
+      "cast": [
+        {
+          "id": "raju",
+          "x": 0.55
+        }
+      ],
+      "dark": 0.3,
+      "caption_y": 1290,
+      "hold": 0.4,
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "zoom": 1.05
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "zoom": 1.1
+        }
+      },
+      "overlay": {
+        "html": "<div id=\"{sid}-glow0\" style=\"position:absolute;left:98px;top:237px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side, rgba(255,236,150,1), rgba(255,214,90,0.55) 35%, rgba(255,200,80,0) 100%);opacity:0;mix-blend-mode:normal\"></div><div id=\"{sid}-core0\" style=\"position:absolute;left:218px;top:351px;width:60px;height:72px;border-radius:50%;background:radial-gradient(closest-side, #FFFDE8, #FFE680 70%, rgba(255,230,128,0));opacity:0\"></div><div id=\"{sid}-n0\" style=\"position:absolute;left:248px;top:439px;transform:translateX(-50%);background:#2B2B2B;color:#fff;font-weight:900;font-size:36px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">A</div><div id=\"{sid}-glow1\" style=\"position:absolute;left:397px;top:237px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side, rgba(255,236,150,1), rgba(255,214,90,0.55) 35%, rgba(255,200,80,0) 100%);opacity:0;mix-blend-mode:normal\"></div><div id=\"{sid}-core1\" style=\"position:absolute;left:517px;top:351px;width:60px;height:72px;border-radius:50%;background:radial-gradient(closest-side, #FFFDE8, #FFE680 70%, rgba(255,230,128,0));opacity:0\"></div><div id=\"{sid}-n1\" style=\"position:absolute;left:547px;top:439px;transform:translateX(-50%);background:#2B2B2B;color:#fff;font-weight:900;font-size:36px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">B</div><div id=\"{sid}-glow2\" style=\"position:absolute;left:718px;top:237px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side, rgba(255,236,150,1), rgba(255,214,90,0.55) 35%, rgba(255,200,80,0) 100%);opacity:0;mix-blend-mode:normal\"></div><div id=\"{sid}-core2\" style=\"position:absolute;left:838px;top:351px;width:60px;height:72px;border-radius:50%;background:radial-gradient(closest-side, #FFFDE8, #FFE680 70%, rgba(255,230,128,0));opacity:0\"></div><div id=\"{sid}-n2\" style=\"position:absolute;left:868px;top:439px;transform:translateX(-50%);background:#2B2B2B;color:#fff;font-weight:900;font-size:36px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">C</div><div id=\"{sid}-jal\" style=\"position:absolute;left:248px;top:497px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:30px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;opacity:0;\">JAL RAHA!</div><div id=\"{sid}-heat\" style=\"position:absolute;left:813px;top:247px;width:110px;height:80px;opacity:0\"><svg viewBox=\"0 0 110 80\" width=\"100%\" height=\"100%\"><path d=\"M22 76 q-12 -16 0 -32 q12 -16 0 -34 M55 76 q-12 -16 0 -32 q12 -16 0 -34 M88 76 q-12 -16 0 -32 q12 -16 0 -34\" fill=\"none\" stroke=\"#FF5A36\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg></div><div id=\"{sid}-garam\" style=\"position:absolute;left:868px;top:497px;transform:translateX(-50%);background:#C8342B;color:#fff;font-weight:900;font-size:30px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;opacity:0;\">GARAM!</div><div id=\"{sid}-thanda\" style=\"position:absolute;left:547px;top:497px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:30px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;opacity:0;\">THANDA</div>",
+        "js": [
+          "tl.to(\"#{sid}-glow0\", {opacity: 1, duration: 0.25}, @L0+0.2);",
+          "tl.to(\"#{sid}-core0\", {opacity: 1, duration: 0.15}, @L0+0.2);",
+          "tl.to(\"#{sid}-glow0\", {opacity: 0.8, duration: 0.6, yoyo: true, repeat: 7, ease: \"sine.inOut\"}, @L0+0.2+0.3);",
+          "tl.fromTo(\"#{sid}-jal\", {opacity: 0, scale: 0.3}, {opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(3)\"}, @L0+0.2+0.3);",
+          "tl.fromTo(\"#{sid}-heat\", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4}, @L1+0.1);",
+          "tl.to(\"#{sid}-heat\", {y: -10, duration: 0.5, yoyo: true, repeat: 7, ease: \"sine.inOut\"}, @L1+0.1+0.4);",
+          "tl.fromTo(\"#{sid}-garam\", {opacity: 0, scale: 0.3}, {opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(3)\"}, @L1+0.1+0.3);",
+          "tl.fromTo(\"#{sid}-thanda\", {opacity: 0, scale: 0.3}, {opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(3)\"}, @L2+0.3);"
+        ],
+        "sfx": [
+          [
+            "reveal",
+            "@L0+0.2"
+          ],
+          [
+            "boing",
+            "@L1+0.1"
+          ],
+          [
+            "pop",
+            "@L2+0.3"
+          ]
+        ],
+        "world": true
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Jo bulb jal raha hai, woh switch do ka.",
+          "say": "जो बल्ब जल रहा है, वो स्विच दो का।",
+          "en": "The bulb that's on is switch two."
+        },
+        {
+          "who": "raju",
+          "caption": "Sss! Yeh bujha hai, par garam hai!",
+          "say": "स्स्स! ये बुझा है, पर गरम है!",
+          "en": "Ouch! This one's off, but it's hot!",
+          "pose": "shocked"
+        },
+        {
+          "who": "foxley",
+          "caption": "Aur jo thanda hai, woh teen!",
+          "say": "और जो ठंडा है, वो तीन!",
+          "en": "And the cold one is three!"
+        }
+      ]
+    },
+    {
+      "set": "ghar_switchboard",
+      "transition": "whoosh",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.2,
+            0.36
+          ],
+          "zoom": 1.6
+        },
+        "to": {
+          "focus": [
+            0.2,
+            0.36
+          ],
+          "zoom": 1.7
+        }
+      },
+      "caption_y": 1290,
+      "hold": 0.5,
+      "overlay": {
+        "html": "<div id=\"{sid}-on1\" style=\"position:absolute;left:73px;top:625px;width:38px;height:51px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-lab1\" style=\"position:absolute;left:92px;top:735px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:38px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;opacity:0;\">C</div><div id=\"{sid}-on2\" style=\"position:absolute;left:126px;top:631px;width:35px;height:49px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-lab2\" style=\"position:absolute;left:143px;top:736px;transform:translateX(-50%);background:#2E9E4F;color:#fff;font-weight:900;font-size:38px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;opacity:0;\">A</div><div id=\"{sid}-on3\" style=\"position:absolute;left:175px;top:636px;width:34px;height:48px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-lab3\" style=\"position:absolute;left:192px;top:738px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:38px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;opacity:0;\">B</div>",
+        "js": [
+          "tl.fromTo(\"#{sid}-lab1\", {opacity: 0, scale: 0.3}, {opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(3)\"}, @L0+0.2);",
+          "tl.fromTo(\"#{sid}-lab2\", {opacity: 0, scale: 0.3}, {opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(3)\"}, @L0+0.6);",
+          "tl.fromTo(\"#{sid}-lab3\", {opacity: 0, scale: 0.3}, {opacity: 1, scale: 1, duration: 0.3, ease: \"back.out(3)\"}, @L0+1.0);"
+        ],
+        "sfx": [
+          [
+            "stamp",
+            "@L0+0.2"
+          ],
+          [
+            "stamp",
+            "@L0+0.6"
+          ],
+          [
+            "stamp",
+            "@L0+1.0"
+          ]
+        ],
+        "world": true
+      },
+      "stamp": {
+        "text": "KAMAAL!",
+        "on": null,
+        "line": 0,
+        "y": 1560
+      },
+      "lines": [
+        {
+          "who": "kareem",
+          "caption": "Waah! Ek hi chakkar mein sab sahi!",
+          "say": "वाह! एक ही चक्कर में सब सही!",
+          "en": "Wow! All correct in a single trip!",
+          "pose": "shocked"
+        }
+      ]
+    },
+    {
+      "set": "ghar_switchboard",
+      "cast": [
+        {
+          "id": "raju",
+          "x": 0.34
+        },
+        {
+          "id": "kareem",
+          "x": 0.72,
+          "face": "left"
+        }
+      ],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.62
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.62
+          ],
+          "zoom": 1.0
+        }
+      },
+      "overlay": {
+        "html": "<div id=\"{sid}-on1\" style=\"position:absolute;left:73px;top:625px;width:38px;height:51px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q1\" style=\"position:absolute;left:92px;top:735px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div><div id=\"{sid}-on2\" style=\"position:absolute;left:126px;top:631px;width:35px;height:49px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q2\" style=\"position:absolute;left:143px;top:736px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div><div id=\"{sid}-on3\" style=\"position:absolute;left:175px;top:636px;width:34px;height:48px;background:rgba(46,158,79,0.85);border-radius:6px;opacity:0\"></div><div id=\"{sid}-q3\" style=\"position:absolute;left:192px;top:738px;transform:translateX(-50%);background:#1F4E5F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:2px 12px;border:4px solid #2B2B2B;border-radius:12px;\">?</div>",
+        "js": [],
+        "sfx": [],
+        "world": true
+      },
+      "hold": 0.6
+    }
+  ]
+}
