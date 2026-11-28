@@ -187,3 +187,28 @@ Sirf ek glass chhoo sakte ho 🥛 Bhara-khaali-bhara kaise? Comment karo! #pahel
 ```
 Kis ne do glass hila diye the? 😂🙋
 ```
+
+---
+
+## 10 (v2, replaces Teen Bulb). Tehkhane Ke Bulb (`output/riddle_bulb2_ur.mp4`)
+Answer: switch 1 on for 5 minutes then off, switch 2 on, go down. Lit = switch 2 (A), warm = switch 1 (C), cold = switch 3 (B).
+
+**Instagram**
+```
+Ek hi mauka! Neeche sirf EK baar 💡🔦
+
+Upar teen switch, tehkhane mein teen bulb: A, B, C. Kaunsa switch kaunsa bulb?
+Sirf ek chakkar mein kaise pata karoge? Comment karo 👇
+
+Engineer doston ko bhejo 😏 Follow karo @askfoxley
+
+#paheli #puzzle #dimagi #urdu #hindi
+```
+**TikTok**
+```
+3 switch, 3 bulb, tehkhane mein sirf ek chakkar 💡 Kaise label karoge? Comment karo! #paheli #puzzle #dimagi #urdu #hindi
+```
+**Pinned comment**
+```
+Garam bulb wala idea kis kis ko aaya tha? 🔥🙋
+```
