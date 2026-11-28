@@ -48,6 +48,22 @@
       ],
       "match_score": 23.5,
       "note": "Mouth sits just under the moustache. The acting sheet has no lathi stick (the turnaround does)."
+    },
+    "eyes": {
+      "neutral": [
+        [
+          100,
+          127,
+          128,
+          160
+        ],
+        [
+          155,
+          125,
+          193,
+          162
+        ]
+      ]
     }
   },
   "voice": {

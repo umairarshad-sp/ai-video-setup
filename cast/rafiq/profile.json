@@ -44,6 +44,26 @@
     "pose_margin_note": "Rafiq's poses overlap on the sheet: crop with a 40px margin; the guilty and pie hats touch exactly at x=1440, so the poses are clipped there (clip_at).",
     "clip_at": [
       1440
+    ],
+    "eyes": {
+      "neutral": [
+        [
+          144,
+          222,
+          174,
+          262
+        ],
+        [
+          204,
+          219,
+          249,
+          260
+        ]
+      ]
+    },
+    "eye_skin_at": [
+      200,
+      200
     ]
   },
   "label": "USTAD RAFIQ",

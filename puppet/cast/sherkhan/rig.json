@@ -43,5 +43,8 @@
     "approved": "2026-11-07",
     "note": "Owner picked option C. Seed 7 had the steadiest timbre of 8 seeds; pitch-lock lines to ~138 Hz."
   },
-  "height": 1.0
+  "height": 1.0,
+  "blink": [
+    "neutral"
+  ]
 }

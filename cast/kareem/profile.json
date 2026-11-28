@@ -49,6 +49,22 @@
       ],
       "match_score": 30.5,
       "note": "Mouth under the moustache, opening into the beard; a crisp patch blends best."
+    },
+    "eyes": {
+      "neutral": [
+        [
+          110,
+          145,
+          142,
+          188
+        ],
+        [
+          179,
+          140,
+          227,
+          185
+        ]
+      ]
     }
   },
   "voice": {

@@ -43,5 +43,8 @@
     "approved": "2026-11-07",
     "note": "Seed 7 chosen by studio/tune_parler.py: steadiest pitch and timbre across sentences."
   },
-  "height": 0.85
+  "height": 0.85,
+  "blink": [
+    "neutral"
+  ]
 }

@@ -55,7 +55,23 @@
       ]
     },
     "pose_margin": 40,
-    "pose_margin_note": "Bunty's shoes overlap the next pose on the sheet; a 40px margin keeps the white toes from being eaten by the edge flood-fill."
+    "pose_margin_note": "Bunty's shoes overlap the next pose on the sheet; a 40px margin keeps the white toes from being eaten by the edge flood-fill.",
+    "eyes": {
+      "neutral": [
+        [
+          146,
+          161,
+          176,
+          202
+        ],
+        [
+          208,
+          156,
+          255,
+          201
+        ]
+      ]
+    }
   },
   "voice": {
     "engine": "elevenlabs",

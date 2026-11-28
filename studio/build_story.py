@@ -20,13 +20,14 @@ A line's "pose" is held while it is spoken: the talk pose lip-syncs; any other p
 drawn expression (use it for shouts). "after" is the pose taken when the line ends.
 """
 import argparse
-import re, json, os, random, shutil, subprocess, sys
+import math, re, json, os, random, shutil, subprocess, sys
 import numpy as np
 import soundfile as sf
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "studio"))
 from lipsync import mouths  # noqa: E402
+from word_times import word_starts  # noqa: E402
 import audio  # noqa: E402
 
 
@@ -43,6 +44,7 @@ class LineCache:
         if not os.path.exists(p):
             raise SystemExit(f"missing voice line for {cid}: {text!r}\n"
                              f"run: .venv-parler/bin/python studio/render_lines.py <episode.json>")
+        self.last_path = p
         a, sr = sf.read(p, dtype="float32")
         assert sr == VSR
         n = int(0.015 * VSR)  # 15 ms fades: no clicks where a line starts or stops
@@ -70,6 +72,7 @@ TEXTS = {
 }
 TEXT = dict(TEXTS["ur"])
 LANG = "ur"
+WORD_TIMES = True   # Whisper word timings for the captions (studio/word_times.py); --no-word-times to skip
 SUBS = False   # English subtitles under the Roman Urdu captions (on by default for the Urdu version)
 SUB_GAP = 240  # px from the top of a caption block to its English subtitle
 
@@ -124,7 +127,7 @@ def plan(ep, voice):
         for li, ln in enumerate(sh.get("lines", [])):
             a = voice.line(ln["who"], say_text(ln))
             dur = len(a) / VSR
-            lines.append({**ln, "start": t, "end": t + dur, "audio": a})
+            lines.append({**ln, "start": t, "end": t + dur, "audio": a, "wav": getattr(voice, "last_path", None)})
             if ln.get("sfx_after"):
                 events.append((ln["sfx_after"], t + dur + 0.05))
             if ln.get("sfx_before"):
@@ -138,6 +141,8 @@ def plan(ep, voice):
                 events.append(("tick", tstart + k))
             sh = {**sh, "_timer_start": tstart}
         t += sh.get("hold", 0.0) + PAD_OUT
+        hb = 30.0 / ep.get("music", {}).get("bpm", 92)
+        t = math.ceil(t / hb - 1e-6) * hb   # the next shot starts on a half-beat
         for name, at in sh.get("sfx", []):
             events.append((name, start + at))
         if sh.get("transition") == "whoosh" and si > 0:
@@ -220,6 +225,7 @@ def build_html(ep, shots, total):
                               "pose": c.get("pose", rig["talk_pose"]), "s": s}
             layers = "".join(f'<img id="{eid}-p-{p}" class="part" src="cast/{c["id"]}/pose_{p}.png" alt="">' for p in rig["poses"])
             layers += "".join(f'<img id="{eid}-m-{m}" class="part" src="cast/{c["id"]}/mouth_{m}.png" alt="">' for m in rig["mouth"]["shapes"])
+            layers += "".join(f'<img id="{eid}-b-{p}" class="part" src="cast/{c["id"]}/blink_{p}.png" alt="">' for p in rig.get("blink", []))
             if c.get("prop") == "kheer":
                 mx, my = mouth_centre(c["id"])
                 # a small smear of kheer on one side of the moustache, a drip and a raisin
@@ -230,6 +236,7 @@ def build_html(ep, shots, total):
                            f'<circle cx="{mx-6}" cy="{my-20}" r="1.8" fill="#FFF4DA"/></svg>')
             ch_html.append(
                 f'<div class="ch" style="left:{left:.1f}px;top:{top:.1f}px;width:{CW*s:.1f}px;height:{CH*s:.1f}px;z-index:{10+ci}">'
+                f'<div class="shadow"></div>'
                 f'<div class="fl{" flip" if flip else ""}"><div id="{eid}-br" class="br"><div id="{eid}-sq" class="sq">{layers}</div></div></div></div>')
             # idle life: breathing + sway, seeded and out of phase
             per = rnd.uniform(2.2, 3.2)
@@ -284,6 +291,16 @@ def build_html(ep, shots, total):
                     prev_m = mouth[f]
             if prev_m != "none":
                 add(f'tl.set("#{eid}-m-{prev_m}", {{opacity: 0}}, {s1});')
+            # blinks: every 2.5-4.5 s, 0.13 s long, only while a pose that has a blink layer is showing
+            bl = set(rig.get("blink", []))
+            if bl:
+                tb = s0 + rnd.uniform(0.5, 1.8)
+                while tb < s1 - 0.4:
+                    f = int((tb - s0) * FPS)
+                    f2 = min(f + 4, len(pose) - 1)
+                    if 0 <= f < len(pose) and pose[f] in bl and pose[f2] == pose[f]:
+                        add(f'tl.set("#{eid}-b-{pose[f]}", {{opacity: 1}}, {tb:.3f}); tl.set("#{eid}-b-{pose[f]}", {{opacity: 0}}, {tb + 0.13:.3f});')
+                    tb += rnd.uniform(2.5, 4.5)
 
         # ---- set signs (text drawn in code so it is always spelled right)
         sign_html = []
@@ -495,6 +512,10 @@ def build_html(ep, shots, total):
             weights = np.array([len(w) + 2 for w in words], float)
             span = (ln["end"] - ln["start"]) * 0.96
             starts = ln["start"] + np.concatenate([[0], np.cumsum(weights)[:-1]]) / weights.sum() * span
+            if WORD_TIMES and ln.get("wav"):
+                ws = word_starts(ln["wav"], say_text(ln), words, "en" if LANG == "en" else "hi", ln["end"] - ln["start"])
+                if ws and len(ws) == len(words):
+                    starts = ln["start"] + np.array(ws)
             chunks, cur = [], []
             for wi, w in enumerate(words):
                 cur.append(wi)
@@ -525,7 +546,7 @@ def build_html(ep, shots, total):
                     if wi + 1 < len(words) and wi != ch[-1]:
                         add(f'tl.set("#{cid}w{wi}", {{color: "#FFFFFF"}}, {starts[wi+1]:.3f});')
 
-    body = "\n".join(html + cap_html)
+    body = "\n".join(html + cap_html + ['<div class="badge-wm"><img src="avatar.png" alt=""><span>@AskFoxley</span></div>'])
     tl_js = "\n      ".join(x for x in js if not x.startswith("audio_"))
     return f"""<!doctype html>
 <html lang="en" data-resolution="portrait">
@@ -549,6 +570,12 @@ def build_html(ep, shots, total):
       .world {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; transform-origin: 0 0; }}
       .bg {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; object-fit: cover; }}
       .ch {{ position: absolute; }}
+      .shadow {{ position: absolute; left: 18%; right: 18%; bottom: -16px; height: 34px; border-radius: 50%;
+                 background: radial-gradient(closest-side, rgba(20,12,4,0.42), rgba(20,12,4,0)); }}
+      .badge-wm {{ position: absolute; left: 28px; top: 28px; display: flex; align-items: center; gap: 10px; z-index: 96; opacity: 0.9;
+                   background: rgba(20,24,40,0.55); border-radius: 40px; padding: 5px 18px 5px 5px; }}
+      .badge-wm img {{ width: 58px; height: 58px; border-radius: 50%; border: 3px solid #fff; }}
+      .badge-wm span {{ color: #fff; font-weight: 900; font-size: 28px; letter-spacing: 0.02em; }}
       .fl, .br, .sq {{ position: absolute; inset: 0; }}
       .fl.flip {{ transform: scaleX(-1); }}
       .br, .sq {{ transform-origin: 50% 100%; }}
@@ -633,6 +660,31 @@ def build_html(ep, shots, total):
 
 
 # ---------------------------------------------------------------- main
+def check_timeline(ep, shots, total):
+    """retention rules for single Reels (like ai-videos' check_timeline.py). Returns a list of warnings."""
+    w = []
+    single = bool(ep.get("slug"))
+    first = shots[0]
+    if single and not (first.get("hook") or first.get("title")):
+        w.append("no hook text on the first frame")
+    if single and total > 40:
+        w.append(f"{total:.1f}s long: aim for 35 s or less")
+    q = next((sh for sh in shots if sh.get("timer")), None)
+    if single and q and q["start"] > 22:
+        w.append(f"the question comes at {q['start']:.1f}s: viewers should see the puzzle by about 20 s")
+    for i, sh in enumerate(shots):
+        d = sh["end"] - sh["start"]
+        moving = sh.get("overlay", {}).get("js") or sh.get("card") or sh.get("timer") or len(sh.get("lines", [])) > 1
+        if d > 9 and not moving:
+            w.append(f"shot {i} holds {d:.1f}s with little change: add a cut, zoom or prop animation")
+        cy = sh.get("caption_y", CAPTION_TOP)
+        if cy > 1320:
+            w.append(f"shot {i}: captions at y {cy} run into the TikTok/Reels buttons")
+    if single and shots[-1]["set"] != shots[0]["set"]:
+        w.append("last shot is not the first shot's set: the Reel will not loop cleanly")
+    return w
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episode")
@@ -640,10 +692,13 @@ def main():
     ap.add_argument("--draft", action="store_true")
     ap.add_argument("--lang", default="ur", choices=["ur", "en"])
     ap.add_argument("--no-subs", action="store_true", help="no English subtitles on the Urdu version")
+    ap.add_argument("--check", action="store_true", help="only plan the timeline and print the retention checks")
+    ap.add_argument("--no-word-times", action="store_true", help="estimate caption word timing instead of Whisper")
     a = ap.parse_args()
     ep = json.load(open(a.episode))
-    global LANG, SUBS
+    global LANG, SUBS, WORD_TIMES
     LANG = a.lang
+    WORD_TIMES = not a.no_word_times
     SUBS = LANG == "ur" and not a.no_subs
     TEXT.update(TEXTS[LANG])
     name = f"story_{int(ep['number']):03d}_part{int(ep['part'])}" + ("" if LANG == "ur" and int(ep["number"]) == 1 else f"_{LANG}")
@@ -654,6 +709,7 @@ def main():
     os.makedirs(os.path.join(work, "vendor"))
     os.makedirs(os.path.join(work, "sets"))
     shutil.copy(os.path.join(ROOT, "node_modules/gsap/dist/gsap.min.js"), os.path.join(work, "vendor"))
+    shutil.copy(os.path.join(ROOT, "branding", "avatar_teal.png"), os.path.join(work, "avatar.png"))
     used_cast = {c["id"] for sh in ep["shots"] for c in sh.get("cast", [])}
     for cid in used_cast:
         shutil.copytree(os.path.join(ROOT, "puppet", "cast", cid), os.path.join(work, "cast", cid))
@@ -666,6 +722,11 @@ def main():
     print("1/4 voices ...")
     shots, track, events, total = plan(ep, LineCache(LANG))
     print(f"    {len(shots)} shots, {total:.1f}s")
+    warns = check_timeline(ep, shots, total)
+    for w in warns:
+        print("    CHECK:", w)
+    if a.check:
+        return
     print("2/4 composition ...")
     html, extra = build_html(ep, shots, total)
     open(os.path.join(work, "index.html"), "w").write(html)

@@ -43,5 +43,8 @@
     "language_code": "hi",
     "approved": "2026-11-07"
   },
-  "height": 0.95
+  "height": 0.95,
+  "blink": [
+    "neutral"
+  ]
 }

@@ -43,5 +43,8 @@
     "approved": "2026-11-07",
     "note": "Owner picked option D. Pitch-lock lines to ~128 Hz."
   },
-  "height": 0.9
+  "height": 0.9,
+  "blink": [
+    "neutral"
+  ]
 }

@@ -182,6 +182,17 @@ Next:
    Waiting on owner backgrounds: desert_village, qila_doors, river_ghat, qila_gate, chhat_rooftop
    (prompts in sets/SETS.md). Captions in `social/`.
 
+8. Polish pack from the ai-videos pipeline (2026-11-28, applies to every render):
+   - Blinks: `studio/make_blinks.py all` writes `puppet/cast/<id>/blink_neutral.png` from hand-set eye boxes in
+     `cast/<id>/profile.json` -> `art.eyes` (+ `art.eye_skin_at` to pin the lid colour); the builder flashes them
+     for 0.13 s every 2.5-4.5 s while that pose shows.
+   - Contact shadows under every character; an @AskFoxley badge (branding/avatar_teal.png) top-left.
+   - Cuts on the beat: each shot change is rounded up to a half-beat of the episode's music bpm.
+   - Exact caption timing: `studio/word_times.py` (faster-whisper "small", CPU) times each spoken word; cached as
+     `work/voicecache/<id>/<line>.words.json`. `--no-word-times` falls back to the estimate.
+   - `build_story.py <ep> --check` prints retention checks (hook on frame 1, <= ~35 s, puzzle by ~20 s, no long
+     static shot, captions clear of the TikTok/Reels buttons, loop back to the first set).
+
 ## Environment notes (cloud sessions)
 
 - Chrome in the renderer cannot reach CDNs: compositions load GSAP from a local

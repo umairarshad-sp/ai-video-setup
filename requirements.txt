@@ -8,3 +8,4 @@ scipy==1.18.1
 # Official Freesound API client from MTG's GitHub. Do NOT use the PyPI package called
 # "freesound-python": it is an unrelated name-squat, not the real client.
 freesound-python @ git+https://github.com/MTG/freesound-python.git@7f53a3e92f2282b26cff3152d4dcc5e4f013d6b9
+faster-whisper==1.2.1  # Whisper word timings for captions (studio/word_times.py)

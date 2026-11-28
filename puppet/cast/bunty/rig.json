@@ -45,5 +45,8 @@
     "pitch_note": "Raised 4 semitones after synthesis with ffmpeg rubberband (formant preserved) so he sounds like a 10-year-old.",
     "approved": "2026-11-07"
   },
-  "height": 0.7
+  "height": 0.7,
+  "blink": [
+    "neutral"
+  ]
 }

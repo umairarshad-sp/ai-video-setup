@@ -42,5 +42,8 @@
     "seed": 1001,
     "approved": "2026-11-07"
   },
-  "height": 1.0
+  "height": 1.0,
+  "blink": [
+    "neutral"
+  ]
 }
