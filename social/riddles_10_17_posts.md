@@ -4,7 +4,7 @@ The answer is in each video, so captions never give it.
 
 ---
 
-## 10. Teen Bulb (`output/riddle_bulb_ur.mp4`)
+## 10. Teen Bulb (OLD, do not post; use Tehkhane Ke Bulb at the bottom) (`output/riddle_bulb_ur.mp4`)
 Answer: switch 1 on for 5 minutes then off, switch 2 on; lit = 2, warm = 1, cold = 3.
 
 **Instagram**
@@ -147,7 +147,7 @@ Answer: grandfather, father and son: three people.
 
 **Instagram**
 ```
-Do baap, do bete... phir bhi teen machhliyan! 🎣🐟
+Do baap, do bete... sirf 3 machhliyan! 🎣🐟
 
 Sab ko ek-ek machhli mili. Yeh kaise hua?
 Comment karo 👇
@@ -158,7 +158,7 @@ Family group mein bhejo 😂 Follow karo @askfoxley
 ```
 **TikTok**
 ```
-Do baap, do bete, teen machhliyan 🎣 Kaise? Comment karo! #paheli #dimagi #riddle #urdu #hindi
+Do baap, do bete, sirf 3 machhliyan 🎣 Sab ko ek-ek kaise mili? Comment karo! #paheli #dimagi #riddle #urdu #hindi
 ```
 **Pinned comment**
 ```
