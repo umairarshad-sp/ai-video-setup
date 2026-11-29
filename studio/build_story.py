@@ -72,6 +72,7 @@ TEXTS = {
 }
 TEXT = dict(TEXTS["ur"])
 LANG = "ur"
+HOOK_MIN_Y = 270   # hooks start below the TikTok tab bar / Reels header (badge sits at 196)
 WORD_TIMES = True   # Whisper word timings for the captions (studio/word_times.py); --no-word-times to skip
 SUBS = False   # English subtitles under the Roman Urdu captions (on by default for the Urdu version)
 SUB_GAP = 240  # px from the top of a caption block to its English subtitle
@@ -439,7 +440,7 @@ def build_html(ep, shots, total):
         if sh.get("hook"):
             # the scroll-stopper: big text that is on screen from the very first frame of the shot
             hk = sh["hook"]
-            hy = f' style="top:{hk["y"]}px"' if "y" in hk else ""
+            hy = f' style="top:{max(hk.get("y", 270), HOOK_MIN_Y)}px"'
             sub = f'<div class="hsub">{esc(L(hk["sub"]))}</div>' if hk.get("sub") else ""
             html.append(f'<div id="{sid}-hook" class="hook"{hy}><div class="hmain">{esc(L(hk["text"]))}</div>{sub}</div>')
             add(f'tl.set("#{sid}-hook", {{opacity: 1}}, {s0});')
@@ -582,7 +583,7 @@ def build_html(ep, shots, total):
       .ch {{ position: absolute; }}
       .shadow {{ position: absolute; left: 18%; right: 18%; bottom: -16px; height: 34px; border-radius: 50%;
                  background: radial-gradient(closest-side, rgba(20,12,4,0.42), rgba(20,12,4,0)); }}
-      .badge-wm {{ position: absolute; left: 28px; top: 28px; display: flex; align-items: center; gap: 10px; z-index: 96; opacity: 0.9;
+      .badge-wm {{ position: absolute; left: 28px; top: 196px; display: flex; align-items: center; gap: 10px; z-index: 96; opacity: 0.9;
                    background: rgba(20,24,40,0.55); border-radius: 40px; padding: 5px 18px 5px 5px; }}
       .badge-wm img {{ width: 58px; height: 58px; border-radius: 50%; border: 3px solid #fff; }}
       .badge-wm span {{ color: #fff; font-weight: 900; font-size: 28px; letter-spacing: 0.02em; }}

@@ -15,20 +15,7 @@
   "shots": [
     {
       "set": "river_ghat",
-      "cast": [
-        {
-          "id": "jamil",
-          "x": 0.2
-        },
-        {
-          "id": "raju",
-          "x": 0.5
-        },
-        {
-          "id": "bunty",
-          "x": 0.8
-        }
-      ],
+      "cast": [],
       "camera": {
         "from": {
           "focus": [
@@ -55,7 +42,7 @@
       "caption_y": 1290,
       "hold": 0.1,
       "hook": {
-        "text": "DO BAAP, DO BETE... PHIR BHI TEEN MACHHLIYAN!",
+        "text": "DO BAAP, DO BETE... SIRF 3 MACHHLIYAN!",
         "y": 110,
         "dur": 99
       },
@@ -74,7 +61,7 @@
         }
       ],
       "overlay": {
-        "html": "<div style=\"position:absolute;left:40px;right:40px;top:590px;height:200px;background:rgba(255,248,230,0.94);border:8px solid #2B2B2B;border-radius:30px;box-shadow:0 12px 0 #2B2B2B\"><div style=\"position:absolute;left:0;right:0;top:-34px;text-align:center\"><span style=\"background:#1F4E5F;color:#fff;font-weight:900;font-size:36px;padding:4px 24px;border:6px solid #2B2B2B;border-radius:18px\">3 MACHHLIYAN</span></div></div><div id=\"{sid}-f0\" style=\"position:absolute;left:170px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f1\" style=\"position:absolute;left:440px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f2\" style=\"position:absolute;left:710px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div>",
+        "html": "<div style=\"position:absolute;left:40px;right:40px;top:590px;height:200px;background:rgba(255,248,230,0.94);border:8px solid #2B2B2B;border-radius:30px;box-shadow:0 12px 0 #2B2B2B\"><div style=\"position:absolute;left:0;right:0;top:-34px;text-align:center\"><span style=\"background:#1F4E5F;color:#fff;font-weight:900;font-size:36px;padding:4px 24px;border:6px solid #2B2B2B;border-radius:18px\">3 MACHHLIYAN</span></div></div><div id=\"{sid}-f0\" style=\"position:absolute;left:170px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f1\" style=\"position:absolute;left:440px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f2\" style=\"position:absolute;left:710px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div style=\"position:absolute;left:113px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:195px;top:806px;transform:translateX(-50%);background:#2E9E4F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BAAP</div><div style=\"position:absolute;left:343px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:425px;top:806px;transform:translateX(-50%);background:#2E9E4F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BAAP</div><div style=\"position:absolute;left:573px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:655px;top:806px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BETA</div><div style=\"position:absolute;left:803px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:885px;top:806px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BETA</div>",
         "js": [],
         "sfx": []
       }
@@ -82,20 +69,7 @@
     {
       "set": "river_ghat",
       "transition": "whoosh",
-      "cast": [
-        {
-          "id": "jamil",
-          "x": 0.2
-        },
-        {
-          "id": "raju",
-          "x": 0.5
-        },
-        {
-          "id": "bunty",
-          "x": 0.8
-        }
-      ],
+      "cast": [],
       "camera": {
         "from": {
           "focus": [
@@ -138,7 +112,7 @@
         }
       ],
       "overlay": {
-        "html": "<div style=\"position:absolute;left:40px;right:40px;top:590px;height:200px;background:rgba(255,248,230,0.94);border:8px solid #2B2B2B;border-radius:30px;box-shadow:0 12px 0 #2B2B2B\"><div style=\"position:absolute;left:0;right:0;top:-34px;text-align:center\"><span style=\"background:#1F4E5F;color:#fff;font-weight:900;font-size:36px;padding:4px 24px;border:6px solid #2B2B2B;border-radius:18px\">3 MACHHLIYAN</span></div></div><div id=\"{sid}-f0\" style=\"position:absolute;left:170px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f1\" style=\"position:absolute;left:440px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f2\" style=\"position:absolute;left:710px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div>",
+        "html": "<div style=\"position:absolute;left:40px;right:40px;top:590px;height:200px;background:rgba(255,248,230,0.94);border:8px solid #2B2B2B;border-radius:30px;box-shadow:0 12px 0 #2B2B2B\"><div style=\"position:absolute;left:0;right:0;top:-34px;text-align:center\"><span style=\"background:#1F4E5F;color:#fff;font-weight:900;font-size:36px;padding:4px 24px;border:6px solid #2B2B2B;border-radius:18px\">3 MACHHLIYAN</span></div></div><div id=\"{sid}-f0\" style=\"position:absolute;left:170px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f1\" style=\"position:absolute;left:440px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f2\" style=\"position:absolute;left:710px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div style=\"position:absolute;left:113px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:195px;top:806px;transform:translateX(-50%);background:#2E9E4F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BAAP</div><div style=\"position:absolute;left:343px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:425px;top:806px;transform:translateX(-50%);background:#2E9E4F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BAAP</div><div style=\"position:absolute;left:573px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:655px;top:806px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BETA</div><div style=\"position:absolute;left:803px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:885px;top:806px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BETA</div>",
         "js": [],
         "sfx": []
       }
@@ -243,20 +217,7 @@
     },
     {
       "set": "river_ghat",
-      "cast": [
-        {
-          "id": "jamil",
-          "x": 0.2
-        },
-        {
-          "id": "raju",
-          "x": 0.5
-        },
-        {
-          "id": "bunty",
-          "x": 0.8
-        }
-      ],
+      "cast": [],
       "camera": {
         "from": {
           "focus": [
@@ -275,7 +236,7 @@
       },
       "feet": 0.93,
       "overlay": {
-        "html": "<div style=\"position:absolute;left:40px;right:40px;top:590px;height:200px;background:rgba(255,248,230,0.94);border:8px solid #2B2B2B;border-radius:30px;box-shadow:0 12px 0 #2B2B2B\"><div style=\"position:absolute;left:0;right:0;top:-34px;text-align:center\"><span style=\"background:#1F4E5F;color:#fff;font-weight:900;font-size:36px;padding:4px 24px;border:6px solid #2B2B2B;border-radius:18px\">3 MACHHLIYAN</span></div></div><div id=\"{sid}-f0\" style=\"position:absolute;left:170px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f1\" style=\"position:absolute;left:440px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f2\" style=\"position:absolute;left:710px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div>",
+        "html": "<div style=\"position:absolute;left:40px;right:40px;top:590px;height:200px;background:rgba(255,248,230,0.94);border:8px solid #2B2B2B;border-radius:30px;box-shadow:0 12px 0 #2B2B2B\"><div style=\"position:absolute;left:0;right:0;top:-34px;text-align:center\"><span style=\"background:#1F4E5F;color:#fff;font-weight:900;font-size:36px;padding:4px 24px;border:6px solid #2B2B2B;border-radius:18px\">3 MACHHLIYAN</span></div></div><div id=\"{sid}-f0\" style=\"position:absolute;left:170px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f1\" style=\"position:absolute;left:440px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div id=\"{sid}-f2\" style=\"position:absolute;left:710px;top:650px;width:200px;height:100px\"><svg viewBox=\"0 0 120 60\" width=\"100%\" height=\"100%\"><g stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M10 30 q40 -34 80 0 q-40 34 -80 0z\" fill=\"#64B5F6\"/><path d=\"M88 30 l26 -18 v36z\" fill=\"#64B5F6\"/></g><circle cx=\"30\" cy=\"26\" r=\"4\" fill=\"#2B2B2B\"/></svg></div><div style=\"position:absolute;left:113px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:195px;top:806px;transform:translateX(-50%);background:#2E9E4F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BAAP</div><div style=\"position:absolute;left:343px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:425px;top:806px;transform:translateX(-50%);background:#2E9E4F;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BAAP</div><div style=\"position:absolute;left:573px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:655px;top:806px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BETA</div><div style=\"position:absolute;left:803px;top:860px;width:165px;height:360px\"><svg viewBox=\"0 0 100 220\" width=\"100%\" height=\"100%\"><g fill=\"#3B3F55\" stroke=\"#2B2B2B\" stroke-width=\"5\"><path d=\"M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z\"/><circle cx=\"50\" cy=\"40\" r=\"30\"/></g><text x=\"50\" y=\"54\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"900\" fill=\"#F2B134\">?</text></svg></div><div style=\"position:absolute;left:885px;top:806px;transform:translateX(-50%);background:#E8762B;color:#fff;font-weight:900;font-size:34px;white-space:nowrap;padding:4px 16px;border:5px solid #2B2B2B;border-radius:16px;z-index:4\">BETA</div>",
         "js": [],
         "sfx": []
       },

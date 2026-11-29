@@ -86,7 +86,7 @@
           "zoom": 1.25
         }
       },
-      "hold": 0.3,
+      "hold": 0.1,
       "lines": [
         {
           "who": "raju",
@@ -116,7 +116,7 @@
           "zoom": 1.25
         }
       },
-      "hold": 0.3,
+      "hold": 0.1,
       "lines": [
         {
           "who": "bunty",
@@ -146,7 +146,7 @@
           "zoom": 1.25
         }
       },
-      "hold": 0.3,
+      "hold": 0.1,
       "lines": [
         {
           "who": "faisal",

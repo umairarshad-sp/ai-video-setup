@@ -238,7 +238,7 @@ r0 = hook_shot("town_park", [{"id": "zara", "x": 0.5}], "TAAZA RANG NE CHOR PAKA
 def alibi(cid, n, cap, say, en, **k):
     c = {"id": cid, "x": 0.5, "num": n}
     return {"set": "town_park", "transition": "whoosh", "cast": [c], "camera": {"from": {"focus": cid, "zoom": 1.25}, "to": {"focus": cid, "zoom": 1.25}},
-            "hold": 0.3, "lines": [ln(cid, cap, say, en)], **k}
+            "hold": 0.1, "lines": [ln(cid, cap, say, en)], **k}
 
 
 ph, pj, ps = stripes(*PAINT_AT)
@@ -346,7 +346,7 @@ EPS["riddle_moze"] = {"number": 313, "part": 1, "slug": "riddle_moze", "title": 
     question("small_bedroom", BUNTY, drawer(), "Kitne? Teen second!", "कितने? तीन सेकंड!", "How many? Three seconds!", main="KITNE MOZE? COMMENT KARO!", dark=0.45),
     {"set": "small_bedroom", "transition": "whoosh", "cast": BUNTY, "camera": cam(), "feet": 0.93, "caption_y": 230, "hold": 0.5, "dark": 0.45,
      "overlay": drawer(pick_at=["@L0+0.5", "@L0+1.3", "@L1+0.4"]), "stamp": {"text": "SIRF 3!", "on": "bunty", "line": 2, "y": 1560},
-     "lines": [ln("foxley", "Pehla kaala, doosra safed... chalo, bura qismat.", "पहला काला, दूसरा सफ़ेद... चलो, बुरी क़िस्मत।",
+     "lines": [ln("foxley", "Pehla kaala, doosra safed... chalo, buri qismat.", "पहला काला, दूसरा सफ़ेद... चलो, बुरी क़िस्मत।",
                   "First black, second white... bad luck.", sfx_before="reveal"),
                ln("foxley", "Lekin teesra kisi na kisi se milega hi! Sirf teen!", "लेकिन तीसरा किसी ना किसी से मिलेगा ही! सिर्फ़ तीन!",
                   "But the third must match one of them! Just three!"),
@@ -533,16 +533,30 @@ def shikari_overlay(roles_at=None, fish_at=None):
 
 
 FAMC = [{"id": c, "x": x} for c, x in FAM]
-s0 = hook_shot("river_ghat", FAMC, "DO BAAP, DO BETE... PHIR BHI TEEN MACHHLIYAN!",
+SIL = ('<svg viewBox="0 0 100 220" width="100%" height="100%"><g fill="#3B3F55" stroke="#2B2B2B" stroke-width="5">'
+       '<path d="M14 216 v-96 q0 -40 36 -40 q36 0 36 40 v96z"/><circle cx="50" cy="40" r="30"/></g>'
+       '<text x="50" y="54" text-anchor="middle" font-size="40" font-weight="900" fill="#F2B134">?</text></svg>')
+
+
+def four_fishers():
+    o = shikari_overlay()
+    for i, (lbl, col) in enumerate((("BAAP", "#2E9E4F"), ("BAAP", "#2E9E4F"), ("BETA", "#E8762B"), ("BETA", "#E8762B"))):
+        x = 105 + i * 230
+        o["html"] += (f'<div style="position:absolute;left:{x + 8}px;top:860px;width:165px;height:360px">{SIL}</div>'
+                      + tag(lbl, x + 90, 806, bg=col, fs=34, center=True))
+    return o
+
+
+s0 = hook_shot("river_ghat", [], "DO BAAP, DO BETE... SIRF 3 MACHHLIYAN!",
                [ln("foxley", "Do baap aur do bete machhli pakarne gaye.", "दो बाप और दो बेटे मछली पकड़ने गए।", "Two fathers and two sons went fishing."),
                 ln("foxley", "Teen machhliyan pakri, aur sab ko ek-ek mili. Kaise?", "तीन मछलियाँ पकड़ीं, और सब को एक-एक मिली। कैसे?",
-                   "They caught three fish, and each got one. How?")], overlay=shikari_overlay())
+                   "They caught three fish, and each got one. How?")], overlay=four_fishers())
 EPS["riddle_shikari"] = {"number": 316, "part": 1, "slug": "riddle_shikari", "title": {"ur": "TEEN SHIKARI", "en": "THREE FISHERMEN"},
   "handle": "@AskFoxley", "music": {"bpm": 102, "gain": 0.5},
   "answer_note": "Only three people: grandfather Jamil, his son Raju, and Raju's son Bunty.",
   "shots": [
     s0,
-    question("river_ghat", FAMC, shikari_overlay(), "Kaise? Teen second!", "कैसे? तीन सेकंड!", "How? Three seconds!", main="KAISE? COMMENT KARO!"),
+    question("river_ghat", [], four_fishers(), "Kaise? Teen second!", "कैसे? तीन सेकंड!", "How? Three seconds!", main="KAISE? COMMENT KARO!"),
     {"set": "river_ghat", "transition": "whoosh", "cast": FAMC, "camera": STILL, "feet": 0.93, "caption_y": 230, "hold": 0.5,
      "overlay": shikari_overlay(roles_at={"jamil": ["@L0+0.6"], "raju": ["@L1+0.3", "@L1+1.4"], "bunty": ["@L0+1.4"]}, fish_at="@L2+0.3"),
      "stamp": {"text": "KAMAAL!", "on": "bunty", "line": 2, "y": 1600},
