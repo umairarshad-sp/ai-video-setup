@@ -29,3 +29,33 @@
    - A series name with a number ("Paheli #12") so people follow for the next one.
 5. **Pin the top 3 reels** (tank, coins, match) on the profile. Bio: "Roz ek dimagi paheli 🧩 Urdu/Hindi · Comment karo 1, 2 ya 3".
 6. **Still missing:** average watch time and skip rate. Instagram shows them only in the app; fill columns O-P of the sheet for the top 4 and 4 weak reels.
+
+## Update: average watch time and skip rate (from the app)
+
+| Reel | Length | Avg watch | Skip rate | Views |
+|---|---|---|---|---|
+| Who stole the painting? | 24 s | 12 s | **33.8%** | 563 |
+| Water tank (Balti) | 19 s | 11 s | **34.9%** | 2,318 |
+| 9 coins (Sikka) | 34 s | 14 s | **35.4%** | 709 |
+| 3 doors | 38 s | 11 s | 42.3% | 330 |
+| One match | 22 s | 9 s | 47.4% | 456 |
+| Detective cases (avg of 9) | 34-53 s | 4-9 s | 50-66% | ~165 |
+| Case answers (avg of 5) | 33-54 s | 8-13 s | 43-64% | ~185 |
+| Sister's age | 30 s | 6 s | 59.7% | 168 |
+
+- **Skip rate decides reach.** Every reel at 35% or below went past 500 views; everything at 42% or above
+  stayed near the test batch. The target is a skip rate under 35%.
+- **People watch about 10 s whatever the length** (4-14 s everywhere). A 19 s reel watched for 11 s is
+  57% watched; a 50 s reel watched for 10 s is 20%. Instagram compares those percentages.
+- **What the low-skip reels share on frame 1:** a big, simple picture of the puzzle (pipes, 9 coins, the
+  painting scene) and a short hook. What the high-skip reels share: a character starts talking a story
+  ("Seth Kareem ne...", "Jab main chhe saal ka tha...") with the puzzle small in a panel, or a dark room.
+
+## Rules from now on (enforced in build_story.py --check)
+1. **Frame 1 is the puzzle:** a big picture (at least about half the screen) with numbered options, plus a
+   hook of six words or fewer. No character introduction first.
+2. **The first spoken line is the question itself** ("Kaunsi balti pehle bharegi?"), not a setup.
+3. **Timing:**
+   - countdown starts by about 6 s
+   - answer by about 10 s
+   - total 15-22 s (picture puzzles), at most 25 s for anything else
