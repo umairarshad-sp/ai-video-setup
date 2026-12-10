@@ -1,0 +1,194 @@
+{
+  "number": 406,
+  "part": 1,
+  "slug": "pic_scale",
+  "format": "picture puzzle 1/2/3 (review 2026-12-10)",
+  "title": {
+    "ur": "TARAAZU PAHELI",
+    "en": "SCALE PUZZLE"
+  },
+  "handle": "@AskFoxley",
+  "music": {
+    "bpm": 110,
+    "gain": 0.5
+  },
+  "answer_note": "answer 2",
+  "shots": [
+    {
+      "set": "gali_street",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "caption_y": 1300,
+      "hold": 0.1,
+      "hook": {
+        "text": "KAUNSA TARAAZU BARABAR HAI?",
+        "dur": 99
+      },
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #6</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><text x=\"500\" y=\"60\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"40\" fill=\"#1F4E5F\">1 AAM = 2 SEB</text><rect x=\"492\" y=\"160\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"276\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-rule\"><rect x=\"350.0\" y=\"152\" width=\"300\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(350.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(650.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"160\" r=\"10\" fill=\"#2B2B2B\"/><rect x=\"162\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"120\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b1\"><rect x=\"85.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(85.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g><g transform=\"translate(255.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"170\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><rect x=\"492\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b2\"><rect x=\"415.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(415.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(585.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"500\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"500\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><rect x=\"822\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"780\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b3\"><rect x=\"745.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(745.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(915.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"830\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"830\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"830\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Ek aam, do seb ke barabar hai. Kaunsa taraazu barabar rahega?",
+          "say": "एक आम, दो सेब के बराबर है। कौनसा तराज़ू बराबर रहेगा?",
+          "en": "One mango weighs as much as two apples. Which scale stays level?"
+        }
+      ]
+    },
+    {
+      "set": "gali_street",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #6</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><text x=\"500\" y=\"60\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"40\" fill=\"#1F4E5F\">1 AAM = 2 SEB</text><rect x=\"492\" y=\"160\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"276\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-rule\"><rect x=\"350.0\" y=\"152\" width=\"300\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(350.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(650.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"160\" r=\"10\" fill=\"#2B2B2B\"/><rect x=\"162\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"120\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b1\"><rect x=\"85.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(85.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g><g transform=\"translate(255.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"170\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><rect x=\"492\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b2\"><rect x=\"415.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(415.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(585.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"500\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"500\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><rect x=\"822\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"780\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b3\"><rect x=\"745.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(745.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(915.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"830\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"830\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"830\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "timer": 3,
+      "timer_y": 1300,
+      "hold": 0.3,
+      "cta": {
+        "after_timer": false,
+        "at": 0.0,
+        "y": 280,
+        "main": "1, 2 YA 3? COMMENT KARO!",
+        "sub": ""
+      },
+      "lines": [],
+      "sfx": [
+        [
+          "riser",
+          0.0
+        ]
+      ]
+    },
+    {
+      "set": "gali_street",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "caption_y": 1300,
+      "hold": 1.6,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #6</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><text x=\"500\" y=\"60\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"40\" fill=\"#1F4E5F\">1 AAM = 2 SEB</text><rect x=\"492\" y=\"160\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"276\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-rule\"><rect x=\"350.0\" y=\"152\" width=\"300\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(350.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(650.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"160\" r=\"10\" fill=\"#2B2B2B\"/><rect x=\"162\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"120\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b1\"><rect x=\"85.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(85.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g><g transform=\"translate(255.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"170\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><rect x=\"492\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b2\"><rect x=\"415.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(415.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(585.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"500\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"500\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><rect x=\"822\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"780\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b3\"><rect x=\"745.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(745.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(915.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"830\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"830\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"830\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g><text id=\"{sid}-ok\" x=\"500\" y=\"420\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"70\" fill=\"#2E9E4F\" opacity=\"0\">&#10003;</text></svg><div id=\"{sid}-share\" style=\"position:absolute;left:60px;right:60px;top:1295px;text-align:center;opacity:0\"><span style=\"display:inline-block;background:#1F4E5F;color:#fff;font-weight:900;font-size:40px;line-height:1.15;padding:10px 24px;border:6px solid #2B2B2B;border-radius:22px\">IS DOST KO BHEJO JO GALAT JAWAB DEGA!</span></div>",
+        "js": [
+          "tl.to(\"#{sid}-b1\", {rotation: 6, svgOrigin: \"170 500\", duration: 0.8, ease: \"elastic.out(1, 0.5)\"}, @L0+0.1);",
+          "tl.to(\"#{sid}-b3\", {rotation: 5, svgOrigin: \"830 500\", duration: 0.8, ease: \"elastic.out(1, 0.5)\"}, @L0+0.1);",
+          "tl.fromTo(\"#{sid}-ok\", {opacity: 0, scale: 2, svgOrigin: \"500 400\"}, {opacity: 1, scale: 1, svgOrigin: \"500 400\", duration: 0.3, ease: \"back.out(3)\"}, @L0+0.1+0.9);",
+          "tl.fromTo(\"#{sid}-share\", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.35, ease: \"back.out(2)\"}, @E0+0.5);"
+        ],
+        "sfx": [
+          [
+            "whoosh",
+            "@L0+0.1"
+          ],
+          [
+            "reveal",
+            "@L0+0.1+0.9"
+          ]
+        ]
+      },
+      "stamp": {
+        "text": "JAWAB: 2",
+        "on": null,
+        "line": 0,
+        "after_line": true,
+        "delay": 0.1,
+        "y": 280,
+        "w": 600
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Do aam yaani chaar seb... number do!",
+          "say": "दो आम यानी चार सेब... नंबर दो!",
+          "en": "Two mangoes equal four apples... number two!",
+          "sfx_before": "reveal"
+        }
+      ]
+    },
+    {
+      "set": "gali_street",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #6</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><text x=\"500\" y=\"60\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"40\" fill=\"#1F4E5F\">1 AAM = 2 SEB</text><rect x=\"492\" y=\"160\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"276\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-rule\"><rect x=\"350.0\" y=\"152\" width=\"300\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(350.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(650.0,160)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"160\" r=\"10\" fill=\"#2B2B2B\"/><rect x=\"162\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"120\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b1\"><rect x=\"85.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(85.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g><g transform=\"translate(255.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"170\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><rect x=\"492\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"450\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b2\"><rect x=\"415.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(415.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g transform=\"translate(12,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(585.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"500\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"500\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"500\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><rect x=\"822\" y=\"500\" width=\"16\" height=\"120\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><rect x=\"780\" y=\"616\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#8A5A2B\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g id=\"{sid}-b3\"><rect x=\"745.0\" y=\"492\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(745.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><ellipse rx=\"30\" ry=\"23\" fill=\"#F2A900\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M9,-21 q12,-14 24,-6 q-10,10 -24,6z\" fill=\"#4CAF50\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g></g><g transform=\"translate(915.0,500)\"><path d=\"M-52,0 h104 q-8,24 -52,24 q-44,0 -52,-24z\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><g transform=\"translate(-34,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(12,-28)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g><g transform=\"translate(-34,-72)\"><circle r=\"22\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-22 v-10\" stroke=\"#2B2B2B\" stroke-width=\"4\"/></g></g></g><circle cx=\"830\" cy=\"500\" r=\"10\" fill=\"#2B2B2B\"/><g><circle cx=\"830\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"830\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "hold": 0.5
+    }
+  ]
+}

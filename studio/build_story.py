@@ -399,7 +399,7 @@ def build_html(ep, shots, total):
         if sh.get("stamp"):
             stp = sh["stamp"]
             on = chars.get(stp.get("on")) or {"head": (W / 2, H / 2)}   # a stamp needs no character (prop-only shots)
-            at = sh["lines"][stp["line"]]["start"] if "line" in stp else s0 + stp.get("at", 0.5)
+            at = (sh["lines"][stp["line"]]["end" if stp.get("after_line") else "start"] + stp.get("delay", 0.0)) if "line" in stp else s0 + stp.get("at", 0.5)
             hx, hy = on["head"]
             sw_ = stp.get("w", 460)
             stamp_overlay = f'<div id="{sid}-stamp" class="stamp" style="left:{(W-sw_)/2:.0f}px;top:{stp.get("y", 1240)}px;width:{sw_}px">{esc(L(stp["text"]))}</div>'
@@ -484,9 +484,10 @@ def build_html(ep, shots, total):
         if sh.get("cta"):
             c = sh["cta"] if isinstance(sh["cta"], dict) else {}
             main = L(c.get("main")) or (TEXT["cta1"] if ep.get("part", 1) == 1 else TEXT["cta2"])
-            sub = L(c.get("sub")) or ((TEXT["sub1"] if ep.get("part", 1) == 1 else TEXT["sub2"]).format(handle=ep.get("handle", "@AskFoxley")))
+            sub = L(c["sub"]) if "sub" in c else ((TEXT["sub1"] if ep.get("part", 1) == 1 else TEXT["sub2"]).format(handle=ep.get("handle", "@AskFoxley")))
             cy = f' style="top:{c["y"]}px"' if "y" in c else ""
-            html.append(f'<div id="{sid}-cta" class="cta"{cy}><div class="cmain">{esc(main)}</div><div class="csub">{esc(sub)}</div></div>')
+            csub = f'<div class="csub">{esc(sub)}</div>' if sub.strip() else ""
+            html.append(f'<div id="{sid}-cta" class="cta"{cy}><div class="cmain">{esc(main)}</div>{csub}</div>')
             ca = (sh["_timer_start"] + sh["timer"]) if c.get("after_timer") and sh.get("timer") else s0 + c.get("at", 0.3)
             add(f'tl.fromTo("#{sid}-cta", {{opacity: 0, scale: 0.6}}, {{opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)"}}, {ca:.3f});')
             if si < len(shots) - 1:

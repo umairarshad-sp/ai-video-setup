@@ -1,0 +1,255 @@
+{
+  "number": 405,
+  "part": 1,
+  "slug": "pic_triangles",
+  "format": "picture puzzle 1/2/3 (review 2026-12-10)",
+  "title": {
+    "ur": "TRIANGLE PAHELI",
+    "en": "TRIANGLE PUZZLE"
+  },
+  "handle": "@AskFoxley",
+  "music": {
+    "bpm": 110,
+    "gain": 0.5
+  },
+  "answer_note": "answer 3",
+  "shots": [
+    {
+      "set": "foxley_study",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "caption_y": 1300,
+      "hold": 0.1,
+      "hook": {
+        "text": "KITNE TRIANGLE HAIN? 90% GALAT!",
+        "dur": 99
+      },
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #5</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><path d=\"M500,90 L860,600 L140,600Z\" fill=\"#FFF3C4\" stroke=\"#2B2B2B\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M500,90 L380,600 M500,90 L620,600\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M295,380 L705,380\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><text x=\"230\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">6</text><g><circle cx=\"450\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"450\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><text x=\"510\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">9</text><g><circle cx=\"730\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"730\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g><text x=\"790\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">12</text></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Is tasveer mein kitne triangle hain?",
+          "say": "इस तस्वीर में कितने ट्रायंगल हैं?",
+          "en": "How many triangles are in this picture?"
+        }
+      ]
+    },
+    {
+      "set": "foxley_study",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #5</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><path d=\"M500,90 L860,600 L140,600Z\" fill=\"#FFF3C4\" stroke=\"#2B2B2B\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M500,90 L380,600 M500,90 L620,600\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M295,380 L705,380\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><text x=\"230\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">6</text><g><circle cx=\"450\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"450\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><text x=\"510\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">9</text><g><circle cx=\"730\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"730\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g><text x=\"790\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">12</text></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "timer": 3,
+      "timer_y": 1300,
+      "hold": 0.3,
+      "cta": {
+        "after_timer": false,
+        "at": 0.0,
+        "y": 280,
+        "main": "1, 2 YA 3? COMMENT KARO!",
+        "sub": ""
+      },
+      "lines": [],
+      "sfx": [
+        [
+          "riser",
+          0.0
+        ]
+      ]
+    },
+    {
+      "set": "foxley_study",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "caption_y": 1300,
+      "hold": 1.6,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #5</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><path d=\"M500,90 L860,600 L140,600Z\" fill=\"#FFF3C4\" stroke=\"#2B2B2B\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M500,90 L380,600 M500,90 L620,600\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M295,380 L705,380\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><text x=\"230\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">6</text><g><circle cx=\"450\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"450\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><text x=\"510\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">9</text><g><circle cx=\"730\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"730\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g><text x=\"790\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">12</text><polygon id=\"{sid}-t0\" points=\"500,90 295,380 432,380\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c0\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">1</text><polygon id=\"{sid}-t1\" points=\"500,90 295,380 568,380\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c1\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">2</text><polygon id=\"{sid}-t2\" points=\"500,90 295,380 705,380\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c2\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">3</text><polygon id=\"{sid}-t3\" points=\"500,90 432,380 568,380\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c3\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">4</text><polygon id=\"{sid}-t4\" points=\"500,90 432,380 705,380\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c4\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">5</text><polygon id=\"{sid}-t5\" points=\"500,90 568,380 705,380\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c5\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">6</text><polygon id=\"{sid}-t6\" points=\"500,90 140,600 380,600\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c6\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">7</text><polygon id=\"{sid}-t7\" points=\"500,90 140,600 620,600\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c7\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">8</text><polygon id=\"{sid}-t8\" points=\"500,90 140,600 860,600\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c8\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">9</text><polygon id=\"{sid}-t9\" points=\"500,90 380,600 620,600\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c9\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">10</text><polygon id=\"{sid}-t10\" points=\"500,90 380,600 860,600\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c10\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">11</text><polygon id=\"{sid}-t11\" points=\"500,90 620,600 860,600\" fill=\"rgba(232,67,43,0.45)\" stroke=\"#C8342B\" stroke-width=\"8\" opacity=\"0\"/><text id=\"{sid}-c11\" x=\"900\" y=\"160\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"110\" fill=\"#C8342B\" opacity=\"0\">12</text></svg><div id=\"{sid}-share\" style=\"position:absolute;left:60px;right:60px;top:1295px;text-align:center;opacity:0\"><span style=\"display:inline-block;background:#1F4E5F;color:#fff;font-weight:900;font-size:40px;line-height:1.15;padding:10px 24px;border:6px solid #2B2B2B;border-radius:22px\">IS DOST KO BHEJO JO GALAT JAWAB DEGA!</span></div>",
+        "js": [
+          "tl.set(\"#{sid}-t0\", {opacity: 1}, @L0+0.1+0.00); tl.set(\"#{sid}-t0\", {opacity: 0}, @L0+0.1+0.30);",
+          "tl.set(\"#{sid}-c0\", {opacity: 1}, @L0+0.1+0.00); tl.set(\"#{sid}-c0\", {opacity: 0}, @L0+0.1+0.32);",
+          "tl.set(\"#{sid}-t1\", {opacity: 1}, @L0+0.1+0.32); tl.set(\"#{sid}-t1\", {opacity: 0}, @L0+0.1+0.62);",
+          "tl.set(\"#{sid}-c1\", {opacity: 1}, @L0+0.1+0.32); tl.set(\"#{sid}-c1\", {opacity: 0}, @L0+0.1+0.64);",
+          "tl.set(\"#{sid}-t2\", {opacity: 1}, @L0+0.1+0.64); tl.set(\"#{sid}-t2\", {opacity: 0}, @L0+0.1+0.94);",
+          "tl.set(\"#{sid}-c2\", {opacity: 1}, @L0+0.1+0.64); tl.set(\"#{sid}-c2\", {opacity: 0}, @L0+0.1+0.96);",
+          "tl.set(\"#{sid}-t3\", {opacity: 1}, @L0+0.1+0.96); tl.set(\"#{sid}-t3\", {opacity: 0}, @L0+0.1+1.26);",
+          "tl.set(\"#{sid}-c3\", {opacity: 1}, @L0+0.1+0.96); tl.set(\"#{sid}-c3\", {opacity: 0}, @L0+0.1+1.28);",
+          "tl.set(\"#{sid}-t4\", {opacity: 1}, @L0+0.1+1.28); tl.set(\"#{sid}-t4\", {opacity: 0}, @L0+0.1+1.58);",
+          "tl.set(\"#{sid}-c4\", {opacity: 1}, @L0+0.1+1.28); tl.set(\"#{sid}-c4\", {opacity: 0}, @L0+0.1+1.60);",
+          "tl.set(\"#{sid}-t5\", {opacity: 1}, @L0+0.1+1.60); tl.set(\"#{sid}-t5\", {opacity: 0}, @L0+0.1+1.90);",
+          "tl.set(\"#{sid}-c5\", {opacity: 1}, @L0+0.1+1.60); tl.set(\"#{sid}-c5\", {opacity: 0}, @L0+0.1+1.92);",
+          "tl.set(\"#{sid}-t6\", {opacity: 1}, @L0+0.1+1.92); tl.set(\"#{sid}-t6\", {opacity: 0}, @L0+0.1+2.22);",
+          "tl.set(\"#{sid}-c6\", {opacity: 1}, @L0+0.1+1.92); tl.set(\"#{sid}-c6\", {opacity: 0}, @L0+0.1+2.24);",
+          "tl.set(\"#{sid}-t7\", {opacity: 1}, @L0+0.1+2.24); tl.set(\"#{sid}-t7\", {opacity: 0}, @L0+0.1+2.54);",
+          "tl.set(\"#{sid}-c7\", {opacity: 1}, @L0+0.1+2.24); tl.set(\"#{sid}-c7\", {opacity: 0}, @L0+0.1+2.56);",
+          "tl.set(\"#{sid}-t8\", {opacity: 1}, @L0+0.1+2.56); tl.set(\"#{sid}-t8\", {opacity: 0}, @L0+0.1+2.86);",
+          "tl.set(\"#{sid}-c8\", {opacity: 1}, @L0+0.1+2.56); tl.set(\"#{sid}-c8\", {opacity: 0}, @L0+0.1+2.88);",
+          "tl.set(\"#{sid}-t9\", {opacity: 1}, @L0+0.1+2.88); tl.set(\"#{sid}-t9\", {opacity: 0}, @L0+0.1+3.18);",
+          "tl.set(\"#{sid}-c9\", {opacity: 1}, @L0+0.1+2.88); tl.set(\"#{sid}-c9\", {opacity: 0}, @L0+0.1+3.20);",
+          "tl.set(\"#{sid}-t10\", {opacity: 1}, @L0+0.1+3.20); tl.set(\"#{sid}-t10\", {opacity: 0}, @L0+0.1+3.50);",
+          "tl.set(\"#{sid}-c10\", {opacity: 1}, @L0+0.1+3.20); tl.set(\"#{sid}-c10\", {opacity: 0}, @L0+0.1+3.52);",
+          "tl.set(\"#{sid}-t11\", {opacity: 1}, @L0+0.1+3.52); tl.set(\"#{sid}-t11\", {opacity: 0}, @L0+0.1+3.82);",
+          "tl.set(\"#{sid}-c11\", {opacity: 1}, @L0+0.1+3.52);",
+          "tl.fromTo(\"#{sid}-share\", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.35, ease: \"back.out(2)\"}, @E0+0.5);"
+        ],
+        "sfx": [
+          [
+            "pop",
+            "@L0+0.1+0.00"
+          ],
+          [
+            "pop",
+            "@L0+0.1+0.32"
+          ],
+          [
+            "pop",
+            "@L0+0.1+0.64"
+          ],
+          [
+            "pop",
+            "@L0+0.1+0.96"
+          ],
+          [
+            "pop",
+            "@L0+0.1+1.28"
+          ],
+          [
+            "pop",
+            "@L0+0.1+1.60"
+          ],
+          [
+            "pop",
+            "@L0+0.1+1.92"
+          ],
+          [
+            "pop",
+            "@L0+0.1+2.24"
+          ],
+          [
+            "pop",
+            "@L0+0.1+2.56"
+          ],
+          [
+            "pop",
+            "@L0+0.1+2.88"
+          ],
+          [
+            "pop",
+            "@L0+0.1+3.20"
+          ],
+          [
+            "pop",
+            "@L0+0.1+3.52"
+          ]
+        ]
+      },
+      "stamp": {
+        "text": "JAWAB: 3",
+        "on": null,
+        "line": 0,
+        "after_line": true,
+        "delay": 0.1,
+        "y": 280,
+        "w": 600
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Upar chhe, neeche bhi chhe... kul baarah!",
+          "say": "ऊपर छह, नीचे भी छह... कुल बारह!",
+          "en": "Six on top, six below... twelve in total!",
+          "sfx_before": "reveal"
+        }
+      ]
+    },
+    {
+      "set": "foxley_study",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #5</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><path d=\"M500,90 L860,600 L140,600Z\" fill=\"#FFF3C4\" stroke=\"#2B2B2B\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M500,90 L380,600 M500,90 L620,600\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M295,380 L705,380\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><g><circle cx=\"170\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"170\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><text x=\"230\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">6</text><g><circle cx=\"450\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"450\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><text x=\"510\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">9</text><g><circle cx=\"730\" cy=\"700\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"730\" y=\"712\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g><text x=\"790\" y=\"722\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"64\" fill=\"#2B2B2B\">12</text></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "hold": 0.5
+    }
+  ]
+}

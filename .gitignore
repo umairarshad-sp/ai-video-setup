@@ -5,7 +5,8 @@ node_modules/
 models/
 # generated
 build/
-work/
+work/*
+!work/voicecache/
 output/
 __pycache__/
 *.pyc

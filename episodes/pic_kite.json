@@ -1,0 +1,190 @@
+{
+  "number": 404,
+  "part": 1,
+  "slug": "pic_kite",
+  "format": "picture puzzle 1/2/3 (review 2026-12-10)",
+  "title": {
+    "ur": "PARCHHAI PAHELI",
+    "en": "SHADOW PUZZLE"
+  },
+  "handle": "@AskFoxley",
+  "music": {
+    "bpm": 110,
+    "gain": 0.5
+  },
+  "answer_note": "answer 3",
+  "shots": [
+    {
+      "set": "chhat_rooftop",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "caption_y": 1300,
+      "hold": 0.1,
+      "hook": {
+        "text": "ASLI PARCHHAI KAUNSI HAI?",
+        "dur": 99
+      },
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #4</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g transform=\"translate(140,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2E9E4F\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,-90 L-62,0 L0,0Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-90 V90 M-62,0 H62\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><path d=\"M265 80 V650\" stroke=\"#C9B48A\" stroke-width=\"6\" stroke-dasharray=\"14 12\"/><text x=\"140\" y=\"720\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"34\" fill=\"#1F4E5F\">PATANG</text><g id=\"{sid}-s1\" transform=\"translate(410,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q-40,40 -10,90 q30,40 -20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-36,119 L8,145 L8,119 L-36,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-32,169 L12,195 L12,169 L-32,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-46,223 L-2,249 L-2,223 L-46,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"410\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"410\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-s2\" transform=\"translate(630,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"630\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"630\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-s3\" transform=\"translate(850,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"850\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"850\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Is patang ki asli parchhai kaunsi hai?",
+          "say": "इस पतंग की असली परछाई कौनसी है?",
+          "en": "Which is this kite's real shadow?"
+        }
+      ]
+    },
+    {
+      "set": "chhat_rooftop",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #4</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g transform=\"translate(140,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2E9E4F\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,-90 L-62,0 L0,0Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-90 V90 M-62,0 H62\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><path d=\"M265 80 V650\" stroke=\"#C9B48A\" stroke-width=\"6\" stroke-dasharray=\"14 12\"/><text x=\"140\" y=\"720\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"34\" fill=\"#1F4E5F\">PATANG</text><g id=\"{sid}-s1\" transform=\"translate(410,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q-40,40 -10,90 q30,40 -20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-36,119 L8,145 L8,119 L-36,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-32,169 L12,195 L12,169 L-32,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-46,223 L-2,249 L-2,223 L-46,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"410\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"410\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-s2\" transform=\"translate(630,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"630\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"630\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-s3\" transform=\"translate(850,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"850\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"850\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "timer": 3,
+      "timer_y": 1300,
+      "hold": 0.3,
+      "cta": {
+        "after_timer": false,
+        "at": 0.0,
+        "y": 280,
+        "main": "1, 2 YA 3? COMMENT KARO!",
+        "sub": ""
+      },
+      "lines": [],
+      "sfx": [
+        [
+          "riser",
+          0.0
+        ]
+      ]
+    },
+    {
+      "set": "chhat_rooftop",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "caption_y": 1300,
+      "hold": 1.6,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #4</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g transform=\"translate(140,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2E9E4F\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,-90 L-62,0 L0,0Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-90 V90 M-62,0 H62\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><path d=\"M265 80 V650\" stroke=\"#C9B48A\" stroke-width=\"6\" stroke-dasharray=\"14 12\"/><text x=\"140\" y=\"720\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"34\" fill=\"#1F4E5F\">PATANG</text><g id=\"{sid}-s1\" transform=\"translate(410,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q-40,40 -10,90 q30,40 -20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-36,119 L8,145 L8,119 L-36,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-32,169 L12,195 L12,169 L-32,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-46,223 L-2,249 L-2,223 L-46,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"410\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"410\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-s2\" transform=\"translate(630,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"630\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"630\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-s3\" transform=\"translate(850,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"850\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"850\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">3</text></g><ellipse id=\"{sid}-ring\" cx=\"850\" cy=\"380\" rx=\"120\" ry=\"330\" fill=\"none\" stroke=\"#C8342B\" stroke-width=\"12\" opacity=\"0\"/></svg><div id=\"{sid}-share\" style=\"position:absolute;left:60px;right:60px;top:1295px;text-align:center;opacity:0\"><span style=\"display:inline-block;background:#1F4E5F;color:#fff;font-weight:900;font-size:40px;line-height:1.15;padding:10px 24px;border:6px solid #2B2B2B;border-radius:22px\">IS DOST KO BHEJO JO GALAT JAWAB DEGA!</span></div>",
+        "js": [
+          "tl.fromTo(\"#{sid}-ring\", {opacity: 0, scale: 1.5, svgOrigin: \"850 380\"}, {opacity: 1, scale: 1, svgOrigin: \"850 380\", duration: 0.35, ease: \"back.out(2)\"}, @L0+0.1+0.4);",
+          "tl.to(\"#{sid}-s1\", {opacity: 0.25, duration: 0.3}, @L0+0.1);",
+          "tl.to(\"#{sid}-s2\", {opacity: 0.25, duration: 0.3}, @L0+0.1);",
+          "tl.fromTo(\"#{sid}-share\", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.35, ease: \"back.out(2)\"}, @E0+0.5);"
+        ],
+        "sfx": [
+          [
+            "reveal",
+            "@L0+0.1+0.4"
+          ]
+        ]
+      },
+      "stamp": {
+        "text": "JAWAB: 3",
+        "on": null,
+        "line": 0,
+        "after_line": true,
+        "delay": 0.1,
+        "y": 280,
+        "w": 600
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Poonch ke teen phundne, aur usi taraf mudi... number teen!",
+          "say": "पूँछ के तीन फुंदने, और उसी तरफ़ मुड़ी... नंबर तीन!",
+          "en": "Three bows on the tail, bending the same way... number three!",
+          "sfx_before": "reveal"
+        }
+      ]
+    },
+    {
+      "set": "chhat_rooftop",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #4</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g transform=\"translate(140,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2E9E4F\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,-90 L-62,0 L0,0Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M0,-90 V90 M-62,0 H62\" stroke=\"#2B2B2B\" stroke-width=\"4\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#E8432B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><path d=\"M265 80 V650\" stroke=\"#C9B48A\" stroke-width=\"6\" stroke-dasharray=\"14 12\"/><text x=\"140\" y=\"720\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"34\" fill=\"#1F4E5F\">PATANG</text><g id=\"{sid}-s1\" transform=\"translate(410,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q-40,40 -10,90 q30,40 -20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-36,119 L8,145 L8,119 L-36,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-32,169 L12,195 L12,169 L-32,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-46,223 L-2,249 L-2,223 L-46,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"410\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"410\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-s2\" transform=\"translate(630,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"630\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"630\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-s3\" transform=\"translate(850,250) scale(1.2)\"><path d=\"M0,-90 L62,0 L0,90 L-62,0Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M0,90 q40,40 10,90 q-30,40 20,90\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"7\"/><path d=\"M-8,119 L36,145 L36,119 L-8,145Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M-12,169 L32,195 L32,169 L-12,195Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/><path d=\"M2,223 L46,249 L46,223 L2,249Z\" fill=\"#2B2B2B\" stroke=\"#2B2B2B\" stroke-width=\"3\"/></g><g><circle cx=\"850\" cy=\"705\" r=\"34\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"850\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"37\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "hold": 0.5
+    }
+  ]
+}

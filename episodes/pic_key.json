@@ -1,0 +1,195 @@
+{
+  "number": 403,
+  "part": 1,
+  "slug": "pic_key",
+  "format": "picture puzzle 1/2/3 (review 2026-12-10)",
+  "title": {
+    "ur": "CHAABI PAHELI",
+    "en": "KEY PUZZLE"
+  },
+  "handle": "@AskFoxley",
+  "music": {
+    "bpm": 110,
+    "gain": 0.5
+  },
+  "answer_note": "answer 1",
+  "shots": [
+    {
+      "set": "qila_gate",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "caption_y": 1300,
+      "hold": 0.1,
+      "hook": {
+        "text": "KAUNSI CHAABI TAALA KHOLEGI?",
+        "dur": 99
+      },
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #3</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g id=\"{sid}-shackle\"><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#9E9E9E\" stroke-width=\"34\"/><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"6\"/></g><rect x=\"300\" y=\"180\" width=\"400\" height=\"250\" rx=\"40\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M370,250 h260 v26 L620,342 L575,342 L565,276 L555,318 L510,318 L500,276 L490,294 L445,294 L435,276 L425,342 L380,342 L370,276 L370,276Z\" fill=\"#3A2410\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/><g id=\"{sid}-k1\"><circle cx=\"350\" cy=\"485\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"485\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,455 h260 v26 L650,547 L605,547 L595,481 L585,523 L540,523 L530,481 L520,499 L475,499 L465,481 L455,547 L410,547 L400,481 L400,481Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"485\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"497\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-k2\"><circle cx=\"350\" cy=\"595\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"595\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,565 h260 v26 L650,657 L605,657 L595,591 L585,609 L540,609 L530,591 L520,633 L475,633 L465,591 L455,657 L410,657 L400,591 L400,591Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"595\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"607\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-k3\"><circle cx=\"350\" cy=\"705\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"705\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,675 h260 v26 L650,767 L605,767 L595,701 L585,743 L540,743 L530,701 L520,767 L475,767 L465,701 L455,719 L410,719 L400,701 L400,701Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"705\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Taale ka nishaan dekho. Kaunsi chaabi isse kholegi?",
+          "say": "ताले का निशान देखो। कौनसी चाबी इसे खोलेगी?",
+          "en": "Look at the lock's shape. Which key opens it?"
+        }
+      ]
+    },
+    {
+      "set": "qila_gate",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #3</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g id=\"{sid}-shackle\"><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#9E9E9E\" stroke-width=\"34\"/><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"6\"/></g><rect x=\"300\" y=\"180\" width=\"400\" height=\"250\" rx=\"40\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M370,250 h260 v26 L620,342 L575,342 L565,276 L555,318 L510,318 L500,276 L490,294 L445,294 L435,276 L425,342 L380,342 L370,276 L370,276Z\" fill=\"#3A2410\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/><g id=\"{sid}-k1\"><circle cx=\"350\" cy=\"485\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"485\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,455 h260 v26 L650,547 L605,547 L595,481 L585,523 L540,523 L530,481 L520,499 L475,499 L465,481 L455,547 L410,547 L400,481 L400,481Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"485\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"497\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-k2\"><circle cx=\"350\" cy=\"595\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"595\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,565 h260 v26 L650,657 L605,657 L595,591 L585,609 L540,609 L530,591 L520,633 L475,633 L465,591 L455,657 L410,657 L400,591 L400,591Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"595\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"607\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-k3\"><circle cx=\"350\" cy=\"705\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"705\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,675 h260 v26 L650,767 L605,767 L595,701 L585,743 L540,743 L530,701 L520,767 L475,767 L465,701 L455,719 L410,719 L400,701 L400,701Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"705\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "timer": 3,
+      "timer_y": 1300,
+      "hold": 0.3,
+      "cta": {
+        "after_timer": false,
+        "at": 0.0,
+        "y": 280,
+        "main": "1, 2 YA 3? COMMENT KARO!",
+        "sub": ""
+      },
+      "lines": [],
+      "sfx": [
+        [
+          "riser",
+          0.0
+        ]
+      ]
+    },
+    {
+      "set": "qila_gate",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "caption_y": 1300,
+      "hold": 1.6,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #3</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g id=\"{sid}-shackle\"><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#9E9E9E\" stroke-width=\"34\"/><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"6\"/></g><rect x=\"300\" y=\"180\" width=\"400\" height=\"250\" rx=\"40\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M370,250 h260 v26 L620,342 L575,342 L565,276 L555,318 L510,318 L500,276 L490,294 L445,294 L435,276 L425,342 L380,342 L370,276 L370,276Z\" fill=\"#3A2410\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/><g id=\"{sid}-k1\"><circle cx=\"350\" cy=\"485\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"485\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,455 h260 v26 L650,547 L605,547 L595,481 L585,523 L540,523 L530,481 L520,499 L475,499 L465,481 L455,547 L410,547 L400,481 L400,481Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"485\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"497\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-k2\"><circle cx=\"350\" cy=\"595\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"595\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,565 h260 v26 L650,657 L605,657 L595,591 L585,609 L540,609 L530,591 L520,633 L475,633 L465,591 L455,657 L410,657 L400,591 L400,591Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"595\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"607\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-k3\"><circle cx=\"350\" cy=\"705\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"705\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,675 h260 v26 L650,767 L605,767 L595,701 L585,743 L540,743 L530,701 L520,767 L475,767 L465,701 L455,719 L410,719 L400,701 L400,701Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"705\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g></svg><div id=\"{sid}-share\" style=\"position:absolute;left:60px;right:60px;top:1295px;text-align:center;opacity:0\"><span style=\"display:inline-block;background:#1F4E5F;color:#fff;font-weight:900;font-size:40px;line-height:1.15;padding:10px 24px;border:6px solid #2B2B2B;border-radius:22px\">IS DOST KO BHEJO JO GALAT JAWAB DEGA!</span></div>",
+        "js": [
+          "tl.to(\"#{sid}-k1\", {x: -30, y: -205, duration: 0.8, ease: \"power2.inOut\"}, @L0+0.1);",
+          "tl.to(\"#{sid}-shackle\", {y: -60, duration: 0.4, ease: \"back.out(3)\"}, @L0+0.1+1.0);",
+          "tl.to(\"#{sid}-k2\", {opacity: 0.25, duration: 0.3}, @L0+0.1);",
+          "tl.to(\"#{sid}-k3\", {opacity: 0.25, duration: 0.3}, @L0+0.1);",
+          "tl.fromTo(\"#{sid}-share\", {opacity: 0, y: 30}, {opacity: 1, y: 0, duration: 0.35, ease: \"back.out(2)\"}, @E0+0.5);"
+        ],
+        "sfx": [
+          [
+            "whoosh",
+            "@L0+0.1"
+          ],
+          [
+            "reveal",
+            "@L0+0.1+1.0"
+          ]
+        ]
+      },
+      "stamp": {
+        "text": "JAWAB: 1",
+        "on": null,
+        "line": 0,
+        "after_line": true,
+        "delay": 0.1,
+        "y": 280,
+        "w": 600
+      },
+      "lines": [
+        {
+          "who": "foxley",
+          "caption": "Daante bilkul taale jaise... chaabi number ek!",
+          "say": "दाँते बिल्कुल ताले जैसे... चाबी नंबर एक!",
+          "en": "The teeth match the lock exactly... key number one!",
+          "sfx_before": "reveal"
+        }
+      ]
+    },
+    {
+      "set": "qila_gate",
+      "cast": [],
+      "camera": {
+        "from": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        },
+        "to": {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1.0
+        }
+      },
+      "dark": 0.15,
+      "overlay": {
+        "html": "<div style=\"position:absolute;right:28px;top:196px;background:#C8342B;color:#fff;font-weight:900;font-size:30px;padding:6px 18px;border:5px solid #2B2B2B;border-radius:20px\">PAHELI #3</div><div style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;background:rgba(255,250,238,0.96);border:9px solid #2B2B2B;border-radius:34px;box-shadow:0 14px 0 #2B2B2B\"></div><svg style=\"position:absolute;left:40px;top:490px;width:1000px;height:790px;overflow:visible\" viewBox=\"0 0 1000 790\"><g id=\"{sid}-shackle\"><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#9E9E9E\" stroke-width=\"34\"/><path d=\"M380 200 v-70 q0 -90 120 -90 q120 0 120 90 v70\" fill=\"none\" stroke=\"#2B2B2B\" stroke-width=\"6\"/></g><rect x=\"300\" y=\"180\" width=\"400\" height=\"250\" rx=\"40\" fill=\"#C98A1C\" stroke=\"#2B2B2B\" stroke-width=\"8\"/><path d=\"M370,250 h260 v26 L620,342 L575,342 L565,276 L555,318 L510,318 L500,276 L490,294 L445,294 L435,276 L425,342 L380,342 L370,276 L370,276Z\" fill=\"#3A2410\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/><g id=\"{sid}-k1\"><circle cx=\"350\" cy=\"485\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"485\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,455 h260 v26 L650,547 L605,547 L595,481 L585,523 L540,523 L530,481 L520,499 L475,499 L465,481 L455,547 L410,547 L400,481 L400,481Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"485\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"497\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">1</text></g><g id=\"{sid}-k2\"><circle cx=\"350\" cy=\"595\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"595\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,565 h260 v26 L650,657 L605,657 L595,591 L585,609 L540,609 L530,591 L520,633 L475,633 L465,591 L455,657 L410,657 L400,591 L400,591Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"595\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"607\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">2</text></g><g id=\"{sid}-k3\"><circle cx=\"350\" cy=\"705\" r=\"52\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"705\" r=\"18\" fill=\"rgba(255,250,238,1)\" stroke=\"#2B2B2B\" stroke-width=\"5\"/><path d=\"M400,675 h260 v26 L650,767 L605,767 L595,701 L585,743 L540,743 L530,701 L520,767 L475,767 L465,701 L455,719 L410,719 L400,701 L400,701Z\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g><g><circle cx=\"120\" cy=\"705\" r=\"32\" fill=\"#F2B134\" stroke=\"#2B2B2B\" stroke-width=\"6\"/><text x=\"120\" y=\"717\" text-anchor=\"middle\" font-family=\"Nunito\" font-weight=\"900\" font-size=\"35\" fill=\"#2B2B2B\">3</text></g></svg>",
+        "js": [],
+        "sfx": []
+      },
+      "hold": 0.5
+    }
+  ]
+}
